@@ -1,0 +1,51 @@
+# ─── Secrets ─────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ─── Python bytecode ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# ─── Eggs / distributions ────────────────────────────────────────────────────
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ─── Test / lint caches ──────────────────────────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# ─── Virtual environments ────────────────────────────────────────────────────
+my_env/
+venv/
+.venv/
+env/
+ENV/
+.env/
+
+# ─── Generated outputs (runtime artefacts, not source) ───────────────────────
+outputs/
+logs/
+tests/
+
+# ─── IDE / OS ────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Obsidian vault settings ─────────────────────────────────────────────────
+CrowdWisdomVault/.obsidian/

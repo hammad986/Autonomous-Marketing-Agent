@@ -1,0 +1,17 @@
+# ─── Core API clients ─────────────────────────────────────────────────────────
+apify-client
+openai
+python-dotenv
+
+# ─── Web / scraping (available for future research agent enhancement) ─────────
+requests
+beautifulsoup4
+
+# ─── Logging ──────────────────────────────────────────────────────────────────
+loguru
+
+# ─── PDF report generation ────────────────────────────────────────────────────
+reportlab
+
+# ─── Telegram Bot ─────────────────────────────────────────────────────────────
+python-telegram-bot
